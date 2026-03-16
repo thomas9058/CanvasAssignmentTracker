@@ -9,7 +9,7 @@ what is due soon without the need to click through each course manually.
 
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/thomas9058/CanvasAssignmentTracker
    cd canvas-assignment-tracker
    ```
 
