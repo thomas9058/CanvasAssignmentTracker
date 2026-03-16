@@ -34,3 +34,25 @@ what is due soon without the need to click through each course manually.
     ```bash
     python app.py
     ```
+
+## Command Line Flags
+
+- Filter by Course Name
+    ```bash
+    python app.py --course "Course Name"
+    ```
+
+- Show assignments due in x days (default 14)
+    ```bash
+    python app.py --days 7
+    ```
+
+- Show all upcoming assignments
+    ```bash
+    python app.py --all
+    ```
+
+- Include overdue assignments
+    ```bash
+    python app.py --include-past
+    ```
