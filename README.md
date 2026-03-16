@@ -56,3 +56,10 @@ what is due soon without the need to click through each course manually.
     ```bash
     python app.py --include-past
     ```
+
+## API Endpoints Used
+
+| Method | Endpoint | Purpose |
+|--------|----------|---------|
+| GET | `/api/v1/courses` | Retrieves the user's active Canvas courses |
+| GET | `/api/v1/courses/:id/assignments` | Retrieves assignments for each course |
